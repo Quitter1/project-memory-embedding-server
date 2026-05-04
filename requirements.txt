@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+sentence-transformers
+torch
+pyyaml
+pydantic
+httpx
+pytest

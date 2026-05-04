@@ -1,0 +1,23 @@
+[project]
+name = "project-memory-embedding-server"
+version = "0.1.0"
+description = "本地 HTTP embedding 服务，基于 sentence-transformers，用于 project-memory-mcp 调用"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi",
+    "uvicorn[standard]",
+    "sentence-transformers",
+    "torch",
+    "pyyaml",
+    "pydantic",
+]
+
+[project.optional-dependencies]
+dev = [
+    "httpx",
+    "pytest",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
